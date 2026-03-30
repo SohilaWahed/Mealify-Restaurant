@@ -1,0 +1,7 @@
+@media screen and (min-width:992px) {
+    .home .content a.book {
+        
+        border-top-left-radius: 0 !important;
+    }
+   
+}

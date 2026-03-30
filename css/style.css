@@ -1,0 +1,163 @@
+:root {
+    --transition-base: all 0.3s ease
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: "Open Sans", sans-serif;
+}
+
+h2 {
+    font-size: 50px;
+    font-family: "Amatic SC", sans-serif;
+}
+
+/* h2 span{
+    color: red;
+} */
+
+body::selection {
+    background-color: red;
+    color: white;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/*  Navbar */
+nav h1 {
+    position: relative;
+}
+
+nav h1::after {
+    content: '';
+    position: absolute;
+    right: -5px;
+    bottom: 5px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: red;
+}
+
+nav ul a {
+    position: relative;
+    transition: var(--transition-base);
+    color: rgba(128, 128, 128, 0.9);
+    transition: var(--transition-base);
+
+}
+
+nav ul a:hover {
+    color: black;
+}
+
+nav ul a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 0;
+    height: 1.5px;
+    background-color: red;
+    bottom: -5px;
+    transition: var(--transition-base);
+}
+
+nav ul a:hover::after {
+    width: 100%;
+}
+
+/* home section */
+
+.home {
+    padding-top: 100px;
+}
+
+.home .image {
+    /* box-shadow: 5px 5px black; */
+    filter: drop-shadow(5px 5px 10px black);
+}
+
+.home .image:hover {
+    animation: headShake 1s infinite;
+}
+
+.home h2 {
+    font-size: 65px;
+    font-weight: bold;
+    color: rgb(55, 55, 63);
+}
+
+.home p {
+    line-height: 26px;
+    color: #4f4f5a;
+}
+
+.home .watch span {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background-image: linear-gradient(to right, red 0 50%, transparent 50% 100%);
+    border-radius: 50%;
+    position: relative;
+}
+
+.home .watch span::after {
+    content: '';
+    width: 35px;
+    height: 35px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+
+}
+
+/* chefs section */
+.chefs .card {
+    overflow: hidden;
+    transition: var(--transition-base);
+}
+
+.chefs .card:hover {
+    transform: scale(1.05);
+}
+
+.chefs .card .image {
+    position: relative;
+}
+
+.chefs .card .image::after {
+    content: '';
+    background-image: url(../Mealify/download.svg);
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    right: 0;
+    height: 50px;
+
+}
+
+.chefs .card .image .social {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: rgba(79, 79, 90, 0.5);
+    padding: 16px;
+    border-radius: 5px;
+    transform: translateX(150%);
+    transition: var(--transition-base);
+}
+
+.chefs .card:hover .image .social {
+    transform: translateX(0);
+
+}
