@@ -1,7 +1,73 @@
+@media screen and (min-width:768px) {
+
+    /* Gallery Section */
+    .gallery .cards {
+        height: 1400px;
+    }
+}
+
 @media screen and (min-width:992px) {
+
+    /* Navbar */
+
+    nav ul a:hover::after {
+        width: 100%;
+    }
+
+    nav ul a.active::after {
+        width: 100%;
+    }
+
+    /* Home Section  */
+
+    .home {
+        height: 100vh;
+    }
+
     .home .content a.book {
-        
         border-top-left-radius: 0 !important;
     }
-   
+
+    /* Gallery Section */
+
+    .gallery .cards {
+        height: 1000px;
+    }
+
+
+    .slicePizza {
+        order: 1;
+    }
+
+    .pizza {
+        order: 2;
+    }
+
+    .steak {
+        order: 3;
+    }
+
+    .omlet {
+        order: 4;
+    }
+
+    .burger {
+        order: 5;
+    }
+
+    .fried {
+        order: 6;
+    }
+
+    .kofta {
+        order: 7;
+    }
+}
+
+@media screen and (min-width:1200px) {
+    
+    /* Gallery Section */
+    .gallery .cards {
+        height: 1150px;
+    }
 }

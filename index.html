@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Mealify | Restaurant</title>
+    <meta name="description"
+        content="Discover delicious meals, fast delivery, and the best pizza in town. Order now بسهولة!">
     <!-- google fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,141 +25,437 @@
     <link rel="stylesheet" href="./css/media.css">
     <!-- style css -->
     <link rel="stylesheet" href="./css/style.css">
+
 </head>
 
-<body>
-    <!-- Navbar -->
-    <nav class="fixed-top py-3 shadow-sm z-3 bg-white">
-        <div class="container d-flex  justify-content-between align-items-center">
-            <h1 class="fs-1 fw-bold text-secondary-emphasis">Mealify</h1>
-            <ul class="list-unstyled d-lg-flex align-items-center gap-3 mb-0 fw-semibold text-capitalize d-none ">
-                <li><a href="#home">home</a></li>
-                <li><a href="#chefs">chefs</a></li>
-                <li><a href="#gallery">gallery</a></li>
-                <li><a href="#contact">contact</a></li>
+<body data-bs-spy="scroll" data-bs-target="#navbar">
 
-            </ul>
-            <div class="fs-3 ">
-                <i class="fa-solid fa-moon me-3 me-lg-0"></i>
-                <i class="fa-solid fa-bars d-lg-none"></i>
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar navbar-expand-lg py-3 shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand  fw-bold  logo" href="#">Mealify</a>
+            <div class="d-flex align-items-center gap-3 order-lg-2">
+                <i id="toggle" class="fa-solid fa-moon fs-3"></i>
+                <button class="navbar-toggler border-0 " type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars fs-3"></i>
+                </button>
             </div>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-capitalize column-gap-5 fw-semibold">
+                    <li class="nav-item">
+                        <a class="nav-link active px-0" aria-current="page" href="#home">home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-0" href="#chefs">chefs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-0" href="#gallery">gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-0" href="#contact">contact</a>
+                    </li>
+                </ul>
+            </div>
+
         </div>
     </nav>
-    <section class="home bg-secondary-subtle pb-5 min-vh-100 d-flex justify-content-center align-items-center"
-        id="home">
-        <div class="container">
-            <div class="row justify-content-lg-between align-items-lg-center">
 
-                <div class="image col-12 col-lg-5 order-lg-2 animate__animated "">
-                    <img src=" ./Mealify/imgi_1_hero-img.png" alt="main-dish" class="w-100">
+    <main>
+        <!-- Home Section -->
+        <section class="home d-flex justify-content-center align-items-center" id="home">
+            <div class="container py-5 py-lg-0">
+                <div class="row justify-content-lg-between align-items-lg-center g-5">
+
+                    <div class="image col-12 col-lg-5 order-lg-2 animate__animated">
+                        <img src=" ./images/imgi_1_hero-img.png" alt="main-dish" class="w-100">
+                    </div>
+
+                    <div class="content col-12 col-lg-5 text-center text-lg-start">
+                        <h2>Enjoy Your Healthy
+                            Delicious Food</h2>
+
+                        <p class="py-4">
+                            Sed autem laudantium dolores. Voluptatem itaque ea consequatur eveniet. Eum quas beatae
+                            cumque
+                            eum quaerat.
+                        </p>
+
+                        <div
+                            class="d-flex justify-content-evenly  justify-content-lg-start gap-lg-5 align-items-center text-capitalize">
+                            <a href="#contact" class="book px-3 py-2 rounded-pill text-white"
+                                aria-label="book a table">book
+                                a table</a>
+                            <div class="watch d-flex align-items-center gap-2">
+                                <span class="d-flex justify-content-center align-items-center"><i
+                                        class="fa-solid fa-play position-relative z-3"></i></span>
+                                <a href="https://youtube.com" class="fw-semibold" aria-label="watch a video">watch a
+                                    video</a>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
+            </div>
+        </section>
 
-                <div class="content col-12 col-lg-5 text-center text-lg-start">
-                    <h2>Enjoy Your Healthy
-                        Delicious Food</h2>
+        <!-- Chefs Secton -->
+        <section class="chefs py-5" id="chefs">
+            <div class="container py-5">
+                <div class="title text-center">
+                    <span class="text-uppercase ">chefs</span>
+                    <h2>Our <span>Professional</span> Chefs</h2>
+                </div>
+                <div class="row py-5 g-4 ">
+                    <div class="col-12 col-md-6 col-lg-4  ">
+                        <div class="card border-0 shadow-sm">
+                            <div class="image">
+                                <div class="social d-flex flex-column gap-2 text-center">
+                                    <a href="https://facebook.com" aria-label="Facebook">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="https://x.com" aria-label="Twitter">
+                                        <i class="fa-brands fa-twitter"></i>
+                                    </a>
+                                    <a href="https://instagram.com" aria-label="Instagram">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                    <a href="https://youtube.com" aria-label="Youtube">
+                                        <i class="fa-brands fa-youtube"></i>
+                                    </a>
 
-                    <p>
-                        Sed autem laudantium dolores. Voluptatem itaque ea consequatur eveniet. Eum quas beatae cumque
-                        eum quaerat.
-                    </p>
+                                </div>
+                                <!-- <img class="wave" src="./images/download.svg" alt=""> -->
+                                <img src="./images/imgi_2_chefs-1.jpg" alt="chef-1" class="w-100 rounded-top-3">
+                            </div>
+                            <div class="content text-center p-3">
+                                <h3 class="fs-4 fw-bold mb-1">Walter White</h3>
+                                <span>Master Chef</span>
+                                <p class="pt-2">Velit aut quia fugit et et. Dolorum ea voluptate vel tempore tenetur
+                                    ipsa
+                                    quae aut. Ipsum exercitationem iure minima enim corporis et voluptate.</p>
+                            </div>
+                        </div>
 
-                    <div class="d-flex justify-content-evenly  justify-content-lg-start gap-lg-5 align-items-center">
-                        <a href="#contact" class="book px-3 py-2 bg-danger rounded-pill text-white text-capitalize">book
-                            a table</a>
-                        <div class="watch d-flex align-items-center gap-2">
-                            <span class="d-flex justify-content-center align-items-center"><i
-                                    class="fa-solid fa-play position-relative z-3"></i></span>
-                            <a href="https://youtube.com" class="fw-semibold">watch a vedio</a>
+
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4  ">
+                        <div class="card border-0 shadow-sm">
+                            <div class="image">
+                                <div class="social d-flex flex-column gap-2 text-center">
+                                    <a href="https://facebook.com" aria-label="Facebook">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="https://x.com" aria-label="Twitter">
+                                        <i class="fa-brands fa-twitter"></i>
+                                    </a>
+                                    <a href="https://instagram.com" aria-label="Instagram">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                    <a href="https://youtube.com" aria-label="Youtube">
+                                        <i class="fa-brands fa-youtube"></i>
+                                    </a>
+
+                                </div>
+
+                                <img src="./images/imgi_3_chefs-2.jpg" alt="chef-2" class="w-100 rounded-top-3">
+                            </div>
+                            <div class="content text-center p-3">
+                                <h3 class="fs-4 fw-bold mb-1">Sarah Jhonson</h3>
+                                <span>Patissier</span>
+                                <p class="pt-2">Quo esse repellendus quia id. Est eum et accusantium pariatur fugit
+                                    nihil
+                                    minima suscipit corporis. Voluptate sed quas reiciendis animi neque sapiente.</p>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+
+                    <div class="col-12 col-md-6 col-lg-4  ">
+                        <div class="card border-0 shadow-sm">
+                            <div class="image">
+                                <div class="social d-flex flex-column gap-2 text-center">
+                                    <a href="https://facebook.com" aria-label="Facebook">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="https://x.com" aria-label="Twitter">
+                                        <i class="fa-brands fa-twitter"></i>
+                                    </a>
+                                    <a href="https://instagram.com" aria-label="Instagram">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                    <a href="https://youtube.com" aria-label="Youtube">
+                                        <i class="fa-brands fa-youtube"></i>
+                                    </a>
+
+                                </div>
+
+                                <img src="./images/imgi_4_chefs-3.jpg" alt="chef-3" class="w-100 rounded-top-3">
+                            </div>
+                            <div class="content text-center p-3">
+                                <h3 class="fs-4 fw-bold mb-1">William Anderson</h3>
+                                <span>Cook</span>
+                                <p class="pt-2">Vero omnis enim consequatur. Voluptas consectetur unde qui molestiae
+                                    deserunt. Voluptates enim aut architecto porro aspernatur molestiae modi.</p>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery  py-5" id="gallery">
+            <div class="container pt-5">
+                <div class="title text-center">
+                    <span class="text-uppercase ">gallery</span>
+                    <h2>Check <span>Our Gallery</span></h2>
+                </div>
+                <div class="row flex-column flex-wrap cards my-5">
+                    <div class="col-12 col-md-6 col-lg-4 slicePizza">
+                        <div class="image">
+                            <img src="./images/slice_pizza.jpg" alt="slice_pizza" class="w-100">
+                            <div
+                                class="layer text-center  d-flex flex-column justify-content-center align-items-center">
+                                <span class="fs-4 fw-bold text-white">Pizza</span>
+                                <p>Hawaiian pizza with ham and pineapple</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 burger">
+                        <div class="image">
+                            <img src="./images/burger.jpg" alt="burger" class="w-100">
+                            <div
+                                class="layer text-center  d-flex flex-column justify-content-center align-items-center">
+                                <span class="fs-4 fw-bold text-white">Burger</span>
+                                <p>grass fed bison hamburger with chips & beer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 pizza">
+                        <div class="image">
+                            <img src="./images/pizza.jpg" alt="pizza" class="w-100">
+                            <div
+                                class="layer text-center  d-flex flex-column justify-content-center align-items-center">
+                                <span class="fs-4 fw-bold text-white">Levitation pizza</span>
+                                <p>Levitation pizza on black background.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 omlet">
+                        <div class="image">
+                            <img src="./images/omlet.jpg" alt="omlet" class="w-100">
+                            <div
+                                class="layer text-center  d-flex flex-column justify-content-center align-items-center">
+                                <span class="fs-4 fw-bold text-white">Frittata</span>
+                                <p>Frittata or potato pie in a ceramic plate</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 steak">
+                        <div class="image">
+                            <img src="./images/steak.jpg" alt="steak" class="w-100">
+                            <div
+                                class="layer text-center  d-flex flex-column justify-content-center align-items-center">
+                                <span class="fs-4 fw-bold text-white">Beef steaks</span>
+                                <p>Tasty beef steaks flying above cast iron grate with fire flames.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 fried">
+                        <div class="image">
+                            <img src="./images/fried.jpg" alt="fried" class="w-100">
+                            <div
+                                class="layer text-center  d-flex flex-column justify-content-center align-items-center">
+                                <span class="fs-4 fw-bold text-white">Crispy Fried Chicken</span>
+                                <p>Golden brown chicken legs with a crunchy coating and juicy meat</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 kofta">
+                        <div class="image">
+                            <img src="./images/kofta.jpg" alt="kofta" class="w-100">
+                            <div
+                                class="layer text-center  d-flex flex-column justify-content-center align-items-center">
+                                <span class="fs-4 fw-bold text-white">Lyulya kebab</span>
+                                <p>Tender and juicy skewers of ground lamb or beef, flavored with aromatic spices and
+                                    herbs
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact py-5" id="contact">
+            <div class="container">
+                <div class="title text-center">
+                    <span class="text-uppercase ">contact</span>
+                    <h2>Need Help ? <span>Contact Us</span></h2>
+                </div>
+                <div class="map py-5">
+                    <iframe src="https://www.google.com/maps/embed?pb=..." title="location of restaurant" width="100%"
+                        height="450" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <div class="card p-3 flex-row align-items-center gap-3 bg-body-tertiary border-0">
+                            <div class="circle">
+                                <i class="fa-regular fa-map"></i>
+                            </div>
+                            <div class="content">
+                                <h3 class="fs-4 fw-bold">Our Address</h3>
+                                <p class="mb-0 text-body-secondary">A108 Adam Street, New York, NY 535022</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="card p-3 flex-row align-items-center gap-3 bg-body-tertiary border-0">
+                            <div class="circle">
+                                <i class="fa-regular fa-envelope"></i>
+                            </div>
+                            <div class="content">
+                                <h3 class="fs-4 fw-bold">Email Us</h3>
+                                <p class="mb-0 text-body-secondary">contact@example.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="card p-3 flex-row align-items-center gap-3 bg-body-tertiary border-0">
+                            <div class="circle">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="content">
+                                <h3 class="fs-4 fw-bold">Call Us</h3>
+                                <p class="mb-0 text-body-secondary">+1 5589 55488 55</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="card p-3 flex-row align-items-center gap-3 bg-body-tertiary border-0">
+                            <div class="circle">
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </div>
+                            <div class="content">
+                                <h3 class="fs-4 fw-bold">Opening Hours</h3>
+                                <p class="mb-0 text-body-secondary"><span class="fw-semibold">Mon-Sat:</span>
+                                    11AM - 23PM; <span class="fw-semibold">Sunday:</span> Closed</p>
+                            </div>
                         </div>
                     </div>
                 </div>
+                <div class="form py-5">
+                    <form action="" class="d-flex flex-column gap-3">
+                        <div class="d-flex flex-column gap-3 flex-md-row">
+                            <input type="text" aria-label="Name" name="name" placeholder="Your Name"
+                                class="form-control p-3 rounded-0">
+                            <input type="email" name="email" aria-label="Email" placeholder="Your Email"
+                                class="form-control p-3 rounded-0">
+                        </div>
+                        <input type="text" name="subject" aria-label="Subject" placeholder="Subject"
+                            class="form-control p-3 rounded-0">
+                        <textarea name="message" aria-label="Message" class="form-control p-3 rounded-0"
+                            placeholder="Message" rows="6"></textarea>
+                        <button type="submit"
+                            class="text-capitalize border-0 text-white rounded-pill px-4 py-2 align-self-center mt-4">send
+                            message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-white py-5">
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div>
+                        <div class="top d-flex gap-3 align-items-center">
+                            <div class="image">
+                                <img src="./images/imgi_12_favicon.png" class="w-100" alt="logo">
+                            </div>
+                            <a class="fw-bold logo" href="#">Mealify</a>
+                        </div>
+                        <p class="pt-1">Mealify is a restaurant landing page that offers a delicious dining experience
+                            to its
+                            customers.</p>
+                        <div class="bottom">
+                            <h4 class="line text-center fs-5 fw-bold">Social Media</h4>
+                            <div class="social d-flex justify-content-evenly fs-3">
+                                <a href="https://x.com" aria-label="Twitter">
+                                    <i class="fa-brands fa-twitter "></i>
+                                </a>
+                                <a href="https://facebook.com" aria-label="Facebook">
+                                    <i class="fa-brands fa-facebook-f "></i>
+                                </a>
+
+                                <a href="https://instagram.com" aria-label="Instagram">
+                                    <i class="fa-brands fa-instagram "></i>
+                                </a>
+                                <a href="https://linkedin.com" aria-label="Linkedin">
+                                    <i class="fa-brands fa-linkedin "></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6 order-md-2 order-lg-0">
+                    <h4 class="fs-5 fw-bold">Subscribe our Newsletter</h4>
+                    <p>Don't miss out on our latest menu updates and exclusive offers - join our newsletter today and
+                        stay up-to-date with all things Mealify!</p>
+                    <div class="d-flex gap-2 ">
+                        <input type="email" aria-label="Email" name="email" placeholder="Enter Your Email Address"
+                            class="w-75 p-2">
+                        <button class="px-2 text-white border-0"><i class="fa-solid fa-envelope"></i> Subscribe</button>
+                    </div>
+                    <div class="links mt-4">
+                        <h4 class="fs-5 fw-bold">Quick Links</h4>
+
+                        <ul class="text-capitalize d-flex flex-wrap list-unstyled">
+                            <li class="w-50 mb-2"><a href="">menu</a></li>
+                            <li class="w-50 mb-2"><a href="">promo</a></li>
+                            <li class="w-50 mb-2"><a href="">about us</a></li>
+                            <li class="w-50 mb-2"><a href="">contact</a></li>
+                            <li class="w-50 mb-2"><a href="">testimonial</a></li>
+                            <li class="w-50 mb-2"><a href="">our partners</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h4 class="fs-5 fw-bold mb-2">Get in Touch</h4>
+                    <p><i class="fa-solid fa-location-dot fs-5 me-2"></i>A108 Adam Street, New York, NY 535022</p>
+                    <p><i class="fa-solid  fa-envelope fs-5 me-2"></i>contact@example.com</p>
+                    <p><i class="fa-solid  fa-phone fs-5 me-2"></i>+1 5589 55488 55</p>
+                </div>
+
 
             </div>
         </div>
-    </section>
-    <section class="chefs py-5 " id="chefs">
+    </footer>
 
-        <div class="container">
-            <div class="title text-center">
-                <span class="text-uppercase ">chefs</span>
-                <h2>Our <span class="text-danger">Proffesional</span> Chefs</h2>
-            </div>
-            <div class="row py-5 g-5 ">
-                <div class="col-12 col-md-6 col-lg-4  ">
-                    <div class="card rounded-3">
-                        <div class="image">
-                            <div class="social d-flex flex-column">
-                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+    <!-- bootstrap js -->
+    <script src="./js/bootstrap.min.js"></script>
+     <script src="./js/main.js"></script>
 
-                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-
-                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-
-                            </div>
-                            <!-- <img class="wave" src="./Mealify/download.svg" alt=""> -->
-                            <img src="./Mealify/imgi_2_chefs-1.jpg" alt="chef-1" class="w-100 rounded-top-3">
-                        </div>
-                        <div class="content text-center p-3">
-                            <h3 class="fs-3 fw-bold">William Anderson</h3>
-                            <h4 class="fs-6 ">Cook</h4>
-                            <p>Vero omnis enim consequatur. Voluptas consectetur unde qui molestiae deserunt. Voluptates
-                                enim aut architecto porro aspernatur molestiae modi.</p>
-                        </div>
-                    </div>
-
-                </div>
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card rounded-3">
-                        <div class="image">
-                            <div class="social d-flex flex-column">
-                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-
-                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-
-                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-                            </div>
-                            <!-- <img class="wave" src="./Mealify/download.svg" alt=""> -->
-                            <img src="./Mealify/imgi_2_chefs-1.jpg" alt="chef-1" class="w-100 rounded-top-3">
-                        </div>
-                        <div class="content text-center p-3">
-                            <h3 class="fs-3 fw-bold">William Anderson</h3>
-                            <h4 class="fs-6 ">Cook</h4>
-                            <p>Vero omnis enim consequatur. Voluptas consectetur unde qui molestiae deserunt. Voluptates
-                                enim aut architecto porro aspernatur molestiae modi.</p>
-                        </div>
-                    </div>
-
-                </div>
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card rounded-3">
-                        <div class="image">
-                            <div class="social d-flex flex-column">
-                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-
-                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-
-                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-
-                            </div>
-                            <!-- <img class="wave" src="./Mealify/download.svg" alt=""> -->
-                            <img src="./Mealify/imgi_2_chefs-1.jpg" alt="chef-1" class="w-100 rounded-top-3">
-                        </div>
-                        <div class="content text-center p-3">
-                            <h3 class="fs-3 fw-bold">William Anderson</h3>
-                            <h4 class="fs-6 ">Cook</h4>
-                            <p>Vero omnis enim consequatur. Voluptas consectetur unde qui molestiae deserunt. Voluptates
-                                enim aut architecto porro aspernatur molestiae modi.</p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-
-    </section>
 </body>
 
 </html>
